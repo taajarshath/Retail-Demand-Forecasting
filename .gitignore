@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+
+# Datasets and generated artifacts
+data/
+models/
+reports/
+local_notebook_backups/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+.kaggle/
+kaggle.json
+access_token
+
+# Local editor settings
+.vscode/
+.DS_Store
+Thumbs.db

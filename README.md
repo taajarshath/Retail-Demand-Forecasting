@@ -137,6 +137,25 @@ After generating the reports:
 & .\.venv\Scripts\python.exe -m pytest tests -v
 ```
 
+## Project Visualizations
+
+### Machine Learning Model Comparison
+
+![Model Comparison](docs/images/model_comparison.png)
+
+### Actual vs Predicted Sales
+
+![Model Evaluation](docs/images/final_forecast_evaluation.png)
+
+### 90-Day Demand Forecast
+
+![Demand Forecast](docs/images/future_demand_forecast.png)
+
+### Inventory Planning and Business Insights
+
+![Inventory Planning](docs/images/inventory_planning.png)
+
+
 ## Limitations
 
 - Forecasts represent a historical forecasting demonstration.
@@ -162,3 +181,4 @@ and illustrative inventory planning.
 Taaj Arshath
 
 Data Science and GenAI Portfolio Project
+
